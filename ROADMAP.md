@@ -25,9 +25,8 @@ this file does not restate delivered work.
 
 ## What's Next
 
-No active phase is currently open. Further work opens on demand, driven by
-concrete consumer needs rather than a standing backlog — see
-[TODO.md](TODO.md). Candidates when demand arises:
+No active phase is currently open. The candidates below are ready to start
+proactively, without waiting for a consumer request — see [TODO.md](TODO.md):
 
 - Rails initializer and contact-payload usage examples in the README.
 - Pagination and rate-limit guidance for list/activity endpoints.

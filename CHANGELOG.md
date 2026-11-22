@@ -6,6 +6,15 @@ reflects gem releases published to RubyGems.
 
 ## [Unreleased]
 
+### Changed
+
+- Updated all development dependencies to their latest releases and pinned
+  every `Gemfile` entry with a pessimistic constraint (`rubocop ~> 1.92`, `rubocop-performance ~> 1.27`,
+  `rspec_junit_formatter ~> 0.8.0`, `simplecov ~> 1.3`); refreshed
+  `Gemfile.lock` via `bundle update --all`. No runtime/gemspec
+  dependency constraints changed.
+
+
 ## [0.2.0] - 2026-07-12
 
 **Release Title:** ruby_api_pack_core Alignment and CI Modernization
